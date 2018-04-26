@@ -18,6 +18,10 @@ Install system dependencies, on Ubuntu:
 ```
 sudo apt-get install build-essential libgmp-dev z3
 ```
+or homebrew:
+```
+brew install gmp z3
+```
 Install sail and it's dependencies:
 ```
 opam install sail
