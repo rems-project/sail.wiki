@@ -22,7 +22,7 @@ or homebrew:
 ```
 brew install gmp z3
 ```
-Install sail and it's dependencies:
+Install sail and its dependencies:
 ```
 opam install sail
 ```
