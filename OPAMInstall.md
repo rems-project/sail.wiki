@@ -12,7 +12,7 @@ eval `opam config env`
 ```
 Add our local opam repo:
 ```
-opam repository add rems https://github.com/rems-project/opam-repository
+opam repository add rems https://github.com/rems-project/opam-repository.git
 ```
 Install system dependencies, on Ubuntu:
 ```
