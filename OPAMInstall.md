@@ -26,3 +26,9 @@ Install sail and it's dependencies:
 ```
 opam install sail
 ```
+If all goes well then you'll have sail in your path:
+```
+which sail
+sail -h
+```
+Some source files that sail uses are found in at ``opam config var sail:doc`` (e.g. for ``$include``) but sail should find those when it needs them.
