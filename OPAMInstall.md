@@ -29,6 +29,6 @@ opam install sail
 If all goes well then you'll have sail in your path:
 ```
 which sail
-sail -h
+sail --help
 ```
 Some source files that sail uses are found in at ``opam config var sail:share`` (e.g. for ``$include <foo.sail>``) but sail should find those when it needs them.
