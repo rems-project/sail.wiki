@@ -1,4 +1,4 @@
-This page describes how to boot FreeBSD on the Sail MIPS64 model found at https://github.com/CTSRD-CHERI/sail-cheri-mips. It assumes you have checkout of the sail repository at `SAIL_DIR` and sail-cheri-mips at `SAIL_CHERI_MIPS_DIR`.
+This page describes how to boot FreeBSD on the Sail MIPS64 model found at https://github.com/CTSRD-CHERI/sail-cheri-mips. It assumes you have a checkout of the sail repository at `SAIL_DIR` and sail-cheri-mips at `SAIL_CHERI_MIPS_DIR`.
 ```
 cd $SAIL_CHERI_MIPS_DIR/mips
 make SAIL_DIR=$SAIL_DIR mips_c
