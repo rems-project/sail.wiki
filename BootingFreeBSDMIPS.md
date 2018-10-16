@@ -3,6 +3,8 @@ This page describes how to boot FreeBSD on the Sail MIPS64 model found at https:
 cd $SAIL_CHERI_MIPS_DIR/mips
 make SAIL_DIR=$SAIL_DIR mips_c
 ```
+*Note*: If you installed sail using opam you can omit SAIL_DIR above and it will use sail from your PATH, however you will still need a checkout of the sail repository for the files described below.
+
 For convenience the sail repository contains a few things you need to test booting. In `$SAIL_DIR/tests/cheri` you will find:
 1) `simboot_128m.sailbin` -- a minimal boot loader in a file format understood by the sail C simulator.
 1) `freebsd-beri-sim-mdroot-smoketest_bootonly-kernel.bz2` -- a bz2 compressed FreeBSD kernel image with an embedded memory disk root filesystem.
