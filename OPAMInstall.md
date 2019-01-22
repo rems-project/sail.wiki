@@ -32,3 +32,25 @@ which sail
 sail --help
 ```
 Some source files that sail uses are found in at ``opam config var sail:share`` (e.g. for ``$include <foo.sail>``) but sail should find those when it needs them.
+
+### Installing development versions of Sail
+Released Sail packages lag behind the latest development in the repository. If you find you need a recently added feature of bug fix you can use opam pin to install the latest version of Sail from the repository. Assuming you have previously followed the above instructions (required to install dependencies):
+```
+git clone https://github.com/rems-project/sail.git
+cd sail
+opam pin add sail .
+```
+will install from a local checkout of the Sail sources.
+
+You can update with new changes as they are committed by pulling and reinstalling:
+```
+git pull
+opam reinstall sail
+```
+
+To remove the pin and revert to the latest released opam package type:
+```
+opam pin remove sail
+```
+
+Alternatively you could follow the instructions to [build Sail manually](/rems-project/sail/blob/sail2/INSTALL.md), optionally skipping the steps to install ott, lem and linksem if they were already installed via opam.
