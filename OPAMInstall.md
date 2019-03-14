@@ -4,7 +4,7 @@ Install opam if you haven't already: https://opam.ocaml.org/doc/Install.html
 
 Use opam to install a version of ocaml we know works for us:
 ```
-opam switch 4.06.0 
+opam switch 4.06.1
 ```
 Setup environment for just installed ocaml:
 ```
