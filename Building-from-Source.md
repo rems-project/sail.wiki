@@ -53,16 +53,25 @@ opam switch create ocaml-base-compiler.4.06.1
 ```
 After doing opam switch it is important to check that the ocaml tools in your $PATH point at the opam installed toolchain, rather than any installed by the distribution package manager.
 
-We now need the following packages from OPAM.
+The `opam` file in the Sail repository specifies the required dependencies:
 ```
-opam install ocamlbuild
-opam install num
-opam install zarith
-opam install menhir
-opam install omd
+depends: [
+  "ocamlfind"
+  "ocamlbuild"
+  "zarith"
+  "menhir"
+  "linenoise" {>= "1.1.0"}
+  "ott" {>= "0.28"}
+  "lem" {>= "2018-12-14"}
+  "linksem" {>= "0.3"}
+  "omd"
+  "conf-gmp"
+  "conf-zlib"
+  "base64" {< "3.0.0"}
+  "yojson"
+]
 ```
-
-
+each of which can be installed using `opam install`. The `opam pin` command can be used to select a specific version of a dependency.
 Ott
 ---
 
