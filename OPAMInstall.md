@@ -6,6 +6,11 @@ Use opam to install a version of ocaml we know works for us:
 ```
 opam switch 4.06.1
 ```
+OR, if you are using opam2, the syntax of the switch command changed slightly:
+```
+opam switch create 4.06.1
+```
+
 Setup environment for just installed ocaml:
 ```
 eval `opam config env` 
