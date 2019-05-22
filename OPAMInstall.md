@@ -8,7 +8,7 @@ opam switch 4.06.1
 ```
 OR, if you are using opam2, the syntax of the switch command changed slightly:
 ```
-opam switch create 4.06.1
+opam switch create ocaml-base-compiler.4.06.1
 ```
 
 Setup environment for just installed ocaml:
