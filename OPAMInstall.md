@@ -1,4 +1,4 @@
-# How to install sail from opam
+# How to install Sail from opam
 
 Install opam if you haven't already: https://opam.ocaml.org/doc/Install.html
 
@@ -58,4 +58,4 @@ To remove the pin and revert to the latest released opam package type:
 opam pin remove sail
 ```
 
-Alternatively you could follow the instructions to [build Sail manually](/rems-project/sail/blob/sail2/INSTALL.md), optionally skipping the steps to install ott, lem and linksem if they were already installed via opam.
+Alternatively you could follow the instructions to [build Sail manually](https://github.com/rems-project/sail/wiki/Building-from-Source), optionally skipping the steps to install ott, lem and linksem if they were already installed via opam.
