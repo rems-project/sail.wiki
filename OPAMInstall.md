@@ -1,1 +1,1 @@
-These instructions have moved to [INSTALL.md](https://github.com/rems-project/sail/blob/sail2/INSTALL.md) in the sail repository. If you followed a link here you might like to ask the maintainer to update their link.
+These instructions have moved to [INSTALL.md](https://github.com/rems-project/sail/blob/sail2/INSTALL.md) in the sail repository. If you followed a link please ask the maintainer of that link to update it.
